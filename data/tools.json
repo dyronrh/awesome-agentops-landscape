@@ -933,5 +933,16 @@
     "pricing_label": "Free tier; $0.99 Day Pass",
     "pricing_url": "https://zambo.dev/day-pass/",
     "display_link": "https://zambo.dev"
+  },
+  {
+    "name": "Fruxon",
+    "category": "paid",
+    "focus": "Managed platform to build, run and operate AI agents across a company's operations: integrations with business systems, tracing & cost per run, spend limits, versioning & rollback, approvals outside the model, and agents that ask the person who owns a decision and wait for the answer",
+    "official_url": "https://fruxon.com/",
+    "github_repo": "",
+    "docs_url": "https://docs.fruxon.com/",
+    "pricing_label": "Custom",
+    "pricing_url": "https://fruxon.com/contact",
+    "display_link": "https://fruxon.com"
   }
 ]
