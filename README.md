@@ -20,7 +20,7 @@ Each week this repository highlights:
 [![License](https://img.shields.io/github/license/dyronrh/awesome-agentops-landscape?style=for-the-badge)](LICENSE)
 
 <!-- META:START -->
-**Last generated:** 2026-11-29  
+**Last generated:** 2026-11-30  
 **Automation:** GitHub Actions + GitHub API
 <!-- META:END -->
 
@@ -114,9 +114,9 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 <!-- OSS_TABLE:START -->
 | Tool | Stars | Links |
 |------|------|------|
-| LiteLLM | ⭐ 64.1k | https://github.com/BerriAI/litellm |
+| LiteLLM | ⭐ 64.2k | https://github.com/BerriAI/litellm |
 | Langfuse | ⭐ 38.0k | https://github.com/langfuse/langfuse |
-| Promptfoo | ⭐ 27.8k | https://github.com/promptfoo/promptfoo |
+| Promptfoo | ⭐ 27.9k | https://github.com/promptfoo/promptfoo |
 | Opik (Comet) | ⭐ 23.5k | https://github.com/comet-ml/opik |
 | DeepEval | ⭐ 19.7k | https://github.com/confident-ai/deepeval |
 | RAGAS | ⭐ 16.5k | https://github.com/explodinggradients/ragas |
@@ -129,7 +129,7 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 | OpenLLMetry | ⭐ 7.6k | https://github.com/traceloop/openllmetry |
 | Helicone | ⭐ 6.3k | https://github.com/Helicone/helicone |
 | AgentOps SDK | ⭐ 6.0k | https://github.com/AgentOps-AI/agentops |
-| Agenta | ⭐ 4.9k | https://github.com/agenta-ai/agenta |
+| Agenta | ⭐ 5.0k | https://github.com/agenta-ai/agenta |
 | TruLens | ⭐ 3.7k | https://github.com/truera/trulens |
 | Laminar | ⭐ 3.5k | https://github.com/lmnr-ai/lmnr |
 | LLM Guard | ⭐ 3.2k | https://github.com/protectai/llm-guard |
@@ -138,19 +138,19 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 | ClawBench | ⭐ 1.4k | https://github.com/TIGER-AI-Lab/ClawBench |
 | OrcaReplay | ⭐ 1.3k | https://github.com/Continuum-AI-Corp/OrcaReplay |
 | Weave (W&B) | ⭐ 1.2k | https://github.com/wandb/weave |
-| WebsiteBench | ⭐ 841 | https://github.com/TIGER-AI-Lab/WebsiteBench |
+| WebsiteBench | ⭐ 859 | https://github.com/TIGER-AI-Lab/WebsiteBench |
 | SandBase Harness | ⭐ 642 | https://github.com/sandbaseai/sandbase-harness |
 | Agent Evaluation (AWS Labs) | ⭐ 377 | https://github.com/awslabs/agent-evaluation |
 | Monocle2AI | ⭐ 345 | https://github.com/monocle2ai/monocle |
 | traceAI | ⭐ 269 | https://github.com/future-agi/traceAI |
 | AgentMeasure | ⭐ 221 | https://github.com/roy-tong/AgentMeasure |
 | AEGIS | ⭐ 162 | https://github.com/antropos17/Aegis |
-| agenttrace | ⭐ 158 | https://github.com/luoyuctl/agenttrace |
+| agenttrace | ⭐ 159 | https://github.com/luoyuctl/agenttrace |
 | KubeStellar | ⭐ 155 | https://github.com/kubestellar/console |
 | Open Bias | ⭐ 140 | https://github.com/open-bias/open-bias |
 | ai-evaluation | ⭐ 129 | https://github.com/future-agi/ai-evaluation |
 | ax | ⭐ 124 | https://github.com/Necmttn/ax |
-| Agent Barn | ⭐ 113 | https://github.com/aai-labs/agent-barn |
+| Agent Barn | ⭐ 116 | https://github.com/aai-labs/agent-barn |
 | RewardHarness | ⭐ 109 | https://github.com/TIGER-AI-Lab/RewardHarness |
 | Dunetrace | ⭐ 72 | https://github.com/dunetrace/dunetrace |
 | agent-command-center-sdk | ⭐ 29 | https://github.com/future-agi/agent-command-center-sdk |
