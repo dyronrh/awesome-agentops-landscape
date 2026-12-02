@@ -20,7 +20,7 @@ Each week this repository highlights:
 [![License](https://img.shields.io/github/license/dyronrh/awesome-agentops-landscape?style=for-the-badge)](LICENSE)
 
 <!-- META:START -->
-**Last generated:** 2026-11-30  
+**Last generated:** 2026-12-02  
 **Automation:** GitHub Actions + GitHub API
 <!-- META:END -->
 
@@ -114,11 +114,11 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 <!-- OSS_TABLE:START -->
 | Tool | Stars | Links |
 |------|------|------|
-| LiteLLM | ⭐ 64.2k | https://github.com/BerriAI/litellm |
-| Langfuse | ⭐ 38.0k | https://github.com/langfuse/langfuse |
+| LiteLLM | ⭐ 64.3k | https://github.com/BerriAI/litellm |
+| Langfuse | ⭐ 38.1k | https://github.com/langfuse/langfuse |
 | Promptfoo | ⭐ 27.9k | https://github.com/promptfoo/promptfoo |
 | Opik (Comet) | ⭐ 23.5k | https://github.com/comet-ml/opik |
-| DeepEval | ⭐ 19.7k | https://github.com/confident-ai/deepeval |
+| DeepEval | ⭐ 19.8k | https://github.com/confident-ai/deepeval |
 | RAGAS | ⭐ 16.5k | https://github.com/explodinggradients/ragas |
 | AgentNeo | ⭐ 16.2k | https://github.com/raga-ai-hub/RagaAI-Catalyst |
 | Phoenix (Arize) | ⭐ 12.5k | https://github.com/Arize-ai/phoenix |
@@ -138,11 +138,11 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 | ClawBench | ⭐ 1.4k | https://github.com/TIGER-AI-Lab/ClawBench |
 | OrcaReplay | ⭐ 1.3k | https://github.com/Continuum-AI-Corp/OrcaReplay |
 | Weave (W&B) | ⭐ 1.2k | https://github.com/wandb/weave |
-| WebsiteBench | ⭐ 859 | https://github.com/TIGER-AI-Lab/WebsiteBench |
+| WebsiteBench | ⭐ 883 | https://github.com/TIGER-AI-Lab/WebsiteBench |
 | SandBase Harness | ⭐ 642 | https://github.com/sandbaseai/sandbase-harness |
 | Agent Evaluation (AWS Labs) | ⭐ 377 | https://github.com/awslabs/agent-evaluation |
 | Monocle2AI | ⭐ 345 | https://github.com/monocle2ai/monocle |
-| traceAI | ⭐ 269 | https://github.com/future-agi/traceAI |
+| traceAI | ⭐ 270 | https://github.com/future-agi/traceAI |
 | AgentMeasure | ⭐ 221 | https://github.com/roy-tong/AgentMeasure |
 | AEGIS | ⭐ 162 | https://github.com/antropos17/Aegis |
 | agenttrace | ⭐ 159 | https://github.com/luoyuctl/agenttrace |
@@ -152,7 +152,7 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 | ax | ⭐ 124 | https://github.com/Necmttn/ax |
 | Agent Barn | ⭐ 116 | https://github.com/aai-labs/agent-barn |
 | RewardHarness | ⭐ 109 | https://github.com/TIGER-AI-Lab/RewardHarness |
-| Dunetrace | ⭐ 72 | https://github.com/dunetrace/dunetrace |
+| Dunetrace | ⭐ 73 | https://github.com/dunetrace/dunetrace |
 | agent-command-center-sdk | ⭐ 29 | https://github.com/future-agi/agent-command-center-sdk |
 | Cognipeer Console | ⭐ 29 | https://github.com/Cognipeer/console |
 | whatbroke | ⭐ 21 | https://github.com/arthi-arumugam-git/whatbroke |
