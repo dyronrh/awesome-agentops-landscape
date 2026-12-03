@@ -871,7 +871,7 @@
   {
     "name": "LLMBrake",
     "category": "open_source",
-    "focus": "In-process per-customer monthly USD budget caps for OpenAI-compatible and Anthropic API calls, with model downgrade near the cap and a hard stop at 100%",
+    "focus": "In-process per-customer monthly USD budget caps for OpenAI-compatible chat-completions calls (Anthropic via its OpenAI-compatible endpoint), with model downgrade near the cap and a hard stop at 100%",
     "official_url": "https://llmbrake.com",
     "github_repo": "llmbrake/llmbrake",
     "docs_url": "https://github.com/llmbrake/llmbrake#readme",
