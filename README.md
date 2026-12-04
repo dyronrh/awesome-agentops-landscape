@@ -20,7 +20,7 @@ Each week this repository highlights:
 [![License](https://img.shields.io/github/license/dyronrh/awesome-agentops-landscape?style=for-the-badge)](LICENSE)
 
 <!-- META:START -->
-**Last generated:** 2026-12-03  
+**Last generated:** 2026-12-04  
 **Automation:** GitHub Actions + GitHub API
 <!-- META:END -->
 
@@ -114,9 +114,9 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 <!-- OSS_TABLE:START -->
 | Tool | Stars | Links |
 |------|------|------|
-| LiteLLM | ⭐ 64.4k | https://github.com/BerriAI/litellm |
-| Langfuse | ⭐ 38.1k | https://github.com/langfuse/langfuse |
-| Promptfoo | ⭐ 27.9k | https://github.com/promptfoo/promptfoo |
+| LiteLLM | ⭐ 64.5k | https://github.com/BerriAI/litellm |
+| Langfuse | ⭐ 38.2k | https://github.com/langfuse/langfuse |
+| Promptfoo | ⭐ 28.0k | https://github.com/promptfoo/promptfoo |
 | Opik (Comet) | ⭐ 23.6k | https://github.com/comet-ml/opik |
 | DeepEval | ⭐ 19.9k | https://github.com/confident-ai/deepeval |
 | RAGAS | ⭐ 16.5k | https://github.com/explodinggradients/ragas |
@@ -138,16 +138,16 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 | ClawBench | ⭐ 1.4k | https://github.com/TIGER-AI-Lab/ClawBench |
 | OrcaReplay | ⭐ 1.3k | https://github.com/Continuum-AI-Corp/OrcaReplay |
 | Weave (W&B) | ⭐ 1.2k | https://github.com/wandb/weave |
-| WebsiteBench | ⭐ 911 | https://github.com/TIGER-AI-Lab/WebsiteBench |
+| WebsiteBench | ⭐ 942 | https://github.com/TIGER-AI-Lab/WebsiteBench |
 | SandBase Harness | ⭐ 642 | https://github.com/sandbaseai/sandbase-harness |
 | Agent Evaluation (AWS Labs) | ⭐ 377 | https://github.com/awslabs/agent-evaluation |
 | Monocle2AI | ⭐ 345 | https://github.com/monocle2ai/monocle |
 | traceAI | ⭐ 270 | https://github.com/future-agi/traceAI |
-| AgentMeasure | ⭐ 227 | https://github.com/roy-tong/AgentMeasure |
+| AgentMeasure | ⭐ 235 | https://github.com/roy-tong/AgentMeasure |
 | AEGIS | ⭐ 162 | https://github.com/antropos17/Aegis |
 | agenttrace | ⭐ 159 | https://github.com/luoyuctl/agenttrace |
 | KubeStellar | ⭐ 156 | https://github.com/kubestellar/console |
-| Open Bias | ⭐ 140 | https://github.com/open-bias/open-bias |
+| Open Bias | ⭐ 139 | https://github.com/open-bias/open-bias |
 | ai-evaluation | ⭐ 129 | https://github.com/future-agi/ai-evaluation |
 | ax | ⭐ 124 | https://github.com/Necmttn/ax |
 | Agent Barn | ⭐ 116 | https://github.com/aai-labs/agent-barn |
