@@ -20,7 +20,7 @@ Each week this repository highlights:
 [![License](https://img.shields.io/github/license/dyronrh/awesome-agentops-landscape?style=for-the-badge)](LICENSE)
 
 <!-- META:START -->
-**Last generated:** 2026-12-04  
+**Last generated:** 2026-12-05  
 **Automation:** GitHub Actions + GitHub API
 <!-- META:END -->
 
@@ -121,7 +121,7 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 | DeepEval | ⭐ 19.9k | https://github.com/confident-ai/deepeval |
 | RAGAS | ⭐ 16.5k | https://github.com/explodinggradients/ragas |
 | AgentNeo | ⭐ 16.2k | https://github.com/raga-ai-hub/RagaAI-Catalyst |
-| Phoenix (Arize) | ⭐ 12.5k | https://github.com/Arize-ai/phoenix |
+| Phoenix (Arize) | ⭐ 12.6k | https://github.com/Arize-ai/phoenix |
 | Bifrost | ⭐ 10.2k | https://github.com/maximhq/bifrost |
 | Evidently AI | ⭐ 8.1k | https://github.com/evidentlyai/evidently |
 | Guardrails AI | ⭐ 7.7k | https://github.com/guardrails-ai/guardrails |
@@ -131,19 +131,19 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 | AgentOps SDK | ⭐ 6.0k | https://github.com/AgentOps-AI/agentops |
 | Agenta | ⭐ 5.0k | https://github.com/agenta-ai/agenta |
 | TruLens | ⭐ 3.7k | https://github.com/truera/trulens |
-| Laminar | ⭐ 3.5k | https://github.com/lmnr-ai/lmnr |
+| Laminar | ⭐ 3.6k | https://github.com/lmnr-ai/lmnr |
 | LLM Guard | ⭐ 3.2k | https://github.com/protectai/llm-guard |
 | OpenLIT | ⭐ 3.1k | https://github.com/openlit/openlit |
 | Future AGI | ⭐ 2.3k | https://github.com/future-agi/future-agi |
 | ClawBench | ⭐ 1.4k | https://github.com/TIGER-AI-Lab/ClawBench |
 | OrcaReplay | ⭐ 1.3k | https://github.com/Continuum-AI-Corp/OrcaReplay |
 | Weave (W&B) | ⭐ 1.2k | https://github.com/wandb/weave |
-| WebsiteBench | ⭐ 942 | https://github.com/TIGER-AI-Lab/WebsiteBench |
+| WebsiteBench | ⭐ 951 | https://github.com/TIGER-AI-Lab/WebsiteBench |
 | SandBase Harness | ⭐ 642 | https://github.com/sandbaseai/sandbase-harness |
 | Agent Evaluation (AWS Labs) | ⭐ 377 | https://github.com/awslabs/agent-evaluation |
 | Monocle2AI | ⭐ 345 | https://github.com/monocle2ai/monocle |
 | traceAI | ⭐ 270 | https://github.com/future-agi/traceAI |
-| AgentMeasure | ⭐ 235 | https://github.com/roy-tong/AgentMeasure |
+| AgentMeasure | ⭐ 239 | https://github.com/roy-tong/AgentMeasure |
 | AEGIS | ⭐ 162 | https://github.com/antropos17/Aegis |
 | agenttrace | ⭐ 159 | https://github.com/luoyuctl/agenttrace |
 | KubeStellar | ⭐ 156 | https://github.com/kubestellar/console |
