@@ -937,7 +937,7 @@
   {
     "name": "orno",
     "category": "open_source",
-    "focus": "Runtime contract for agent loops in CI: YAML limits on iterations, tools, mutations, network and tokens; stops the agent on a breach and records LLM calls for exact replay",
+    "focus": "Runtime for JavaScript agent workflows with policy limits, offline replay, and resume from recorded calls",
     "official_url": "https://github.com/DoctorMozg/orno",
     "github_repo": "DoctorMozg/orno",
     "docs_url": "https://github.com/DoctorMozg/orno#readme",
