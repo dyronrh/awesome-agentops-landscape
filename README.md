@@ -20,7 +20,7 @@ Each week this repository highlights:
 [![License](https://img.shields.io/github/license/dyronrh/awesome-agentops-landscape?style=for-the-badge)](LICENSE)
 
 <!-- META:START -->
-**Last generated:** 2026-12-08  
+**Last generated:** 2026-12-09  
 **Automation:** GitHub Actions + GitHub API
 <!-- META:END -->
 
@@ -114,11 +114,11 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 <!-- OSS_TABLE:START -->
 | Tool | Stars | Links |
 |------|------|------|
-| LiteLLM | ⭐ 64.7k | https://github.com/BerriAI/litellm |
+| LiteLLM | ⭐ 64.8k | https://github.com/BerriAI/litellm |
 | Langfuse | ⭐ 38.4k | https://github.com/langfuse/langfuse |
-| Promptfoo | ⭐ 28.1k | https://github.com/promptfoo/promptfoo |
+| Promptfoo | ⭐ 28.2k | https://github.com/promptfoo/promptfoo |
 | Opik (Comet) | ⭐ 23.6k | https://github.com/comet-ml/opik |
-| DeepEval | ⭐ 20.0k | https://github.com/confident-ai/deepeval |
+| DeepEval | ⭐ 20.2k | https://github.com/confident-ai/deepeval |
 | RAGAS | ⭐ 16.6k | https://github.com/explodinggradients/ragas |
 | AgentNeo | ⭐ 16.2k | https://github.com/raga-ai-hub/RagaAI-Catalyst |
 | Phoenix (Arize) | ⭐ 12.6k | https://github.com/Arize-ai/phoenix |
@@ -139,14 +139,14 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 | OrcaReplay | ⭐ 1.3k | https://github.com/Continuum-AI-Corp/OrcaReplay |
 | Weave (W&B) | ⭐ 1.2k | https://github.com/wandb/weave |
 | WebsiteBench | ⭐ 1.0k | https://github.com/TIGER-AI-Lab/WebsiteBench |
-| SandBase Harness | ⭐ 644 | https://github.com/sandbaseai/sandbase-harness |
+| SandBase Harness | ⭐ 643 | https://github.com/sandbaseai/sandbase-harness |
 | Agent Evaluation (AWS Labs) | ⭐ 378 | https://github.com/awslabs/agent-evaluation |
 | Monocle2AI | ⭐ 346 | https://github.com/monocle2ai/monocle |
-| AgentMeasure | ⭐ 277 | https://github.com/roy-tong/AgentMeasure |
+| AgentMeasure | ⭐ 291 | https://github.com/roy-tong/AgentMeasure |
 | traceAI | ⭐ 270 | https://github.com/future-agi/traceAI |
 | AEGIS | ⭐ 162 | https://github.com/antropos17/Aegis |
 | agenttrace | ⭐ 159 | https://github.com/luoyuctl/agenttrace |
-| KubeStellar | ⭐ 158 | https://github.com/kubestellar/console |
+| KubeStellar | ⭐ 157 | https://github.com/kubestellar/console |
 | Open Bias | ⭐ 139 | https://github.com/open-bias/open-bias |
 | ai-evaluation | ⭐ 129 | https://github.com/future-agi/ai-evaluation |
 | ax | ⭐ 124 | https://github.com/Necmttn/ax |
