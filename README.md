@@ -20,7 +20,7 @@ Each week this repository highlights:
 [![License](https://img.shields.io/github/license/dyronrh/awesome-agentops-landscape?style=for-the-badge)](LICENSE)
 
 <!-- META:START -->
-**Last generated:** 2026-12-09  
+**Last generated:** 2026-12-10  
 **Automation:** GitHub Actions + GitHub API
 <!-- META:END -->
 
@@ -114,8 +114,8 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 <!-- OSS_TABLE:START -->
 | Tool | Stars | Links |
 |------|------|------|
-| LiteLLM | ⭐ 64.8k | https://github.com/BerriAI/litellm |
-| Langfuse | ⭐ 38.4k | https://github.com/langfuse/langfuse |
+| LiteLLM | ⭐ 64.9k | https://github.com/BerriAI/litellm |
+| Langfuse | ⭐ 38.5k | https://github.com/langfuse/langfuse |
 | Promptfoo | ⭐ 28.2k | https://github.com/promptfoo/promptfoo |
 | Opik (Comet) | ⭐ 23.6k | https://github.com/comet-ml/opik |
 | DeepEval | ⭐ 20.2k | https://github.com/confident-ai/deepeval |
@@ -142,13 +142,13 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 | SandBase Harness | ⭐ 643 | https://github.com/sandbaseai/sandbase-harness |
 | Agent Evaluation (AWS Labs) | ⭐ 378 | https://github.com/awslabs/agent-evaluation |
 | Monocle2AI | ⭐ 346 | https://github.com/monocle2ai/monocle |
-| AgentMeasure | ⭐ 291 | https://github.com/roy-tong/AgentMeasure |
-| traceAI | ⭐ 270 | https://github.com/future-agi/traceAI |
-| AEGIS | ⭐ 162 | https://github.com/antropos17/Aegis |
+| AgentMeasure | ⭐ 302 | https://github.com/roy-tong/AgentMeasure |
+| traceAI | ⭐ 271 | https://github.com/future-agi/traceAI |
+| AEGIS | ⭐ 161 | https://github.com/antropos17/Aegis |
 | agenttrace | ⭐ 159 | https://github.com/luoyuctl/agenttrace |
 | KubeStellar | ⭐ 157 | https://github.com/kubestellar/console |
 | Open Bias | ⭐ 139 | https://github.com/open-bias/open-bias |
-| ai-evaluation | ⭐ 129 | https://github.com/future-agi/ai-evaluation |
+| ai-evaluation | ⭐ 130 | https://github.com/future-agi/ai-evaluation |
 | ax | ⭐ 124 | https://github.com/Necmttn/ax |
 | Agent Barn | ⭐ 118 | https://github.com/aai-labs/agent-barn |
 | RewardHarness | ⭐ 109 | https://github.com/TIGER-AI-Lab/RewardHarness |
@@ -156,7 +156,7 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 | agent-command-center-sdk | ⭐ 29 | https://github.com/future-agi/agent-command-center-sdk |
 | Cognipeer Console | ⭐ 28 | https://github.com/Cognipeer/console |
 | whatbroke | ⭐ 21 | https://github.com/arthi-arumugam-git/whatbroke |
-| Ponder | ⭐ 7 | https://github.com/Quinnod345/ponder |
+| Ponder | ⭐ 6 | https://github.com/Quinnod345/ponder |
 | APort | ⭐ 4 | https://github.com/aporthq/aport-integrations |
 | Council of AI GSPC | ⭐ 4 | https://github.com/CSOAI-ORG/councilof-ai |
 | YYLO Benchmark | ⭐ 2 | https://github.com/yylo-dev/yylo-benchmark |
