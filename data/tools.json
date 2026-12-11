@@ -933,5 +933,16 @@
     "pricing_label": "Free tier; $0.99 Day Pass",
     "pricing_url": "https://zambo.dev/day-pass/",
     "display_link": "https://zambo.dev"
+  },
+  {
+    "name": "orno",
+    "category": "open_source",
+    "focus": "Runtime for JavaScript agent workflows with policy limits, offline replay, and resume from recorded calls",
+    "official_url": "https://github.com/DoctorMozg/orno",
+    "github_repo": "DoctorMozg/orno",
+    "docs_url": "https://github.com/DoctorMozg/orno#readme",
+    "pricing_label": "",
+    "pricing_url": "",
+    "display_link": "https://github.com/DoctorMozg/orno"
   }
 ]
