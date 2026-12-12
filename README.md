@@ -20,7 +20,7 @@ Each week this repository highlights:
 [![License](https://img.shields.io/github/license/dyronrh/awesome-agentops-landscape?style=for-the-badge)](LICENSE)
 
 <!-- META:START -->
-**Last generated:** 2026-12-11  
+**Last generated:** 2026-12-12  
 **Automation:** GitHub Actions + GitHub API
 <!-- META:END -->
 
@@ -134,7 +134,7 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 | Laminar | ⭐ 3.6k | https://github.com/lmnr-ai/lmnr |
 | LLM Guard | ⭐ 3.2k | https://github.com/protectai/llm-guard |
 | OpenLIT | ⭐ 3.2k | https://github.com/openlit/openlit |
-| Future AGI | ⭐ 2.4k | https://github.com/future-agi/future-agi |
+| Future AGI | ⭐ 2.5k | https://github.com/future-agi/future-agi |
 | ClawBench | ⭐ 1.4k | https://github.com/TIGER-AI-Lab/ClawBench |
 | OrcaReplay | ⭐ 1.3k | https://github.com/Continuum-AI-Corp/OrcaReplay |
 | Weave (W&B) | ⭐ 1.2k | https://github.com/wandb/weave |
@@ -142,15 +142,15 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 | SandBase Harness | ⭐ 642 | https://github.com/sandbaseai/sandbase-harness |
 | Agent Evaluation (AWS Labs) | ⭐ 378 | https://github.com/awslabs/agent-evaluation |
 | Monocle2AI | ⭐ 346 | https://github.com/monocle2ai/monocle |
-| AgentMeasure | ⭐ 308 | https://github.com/roy-tong/AgentMeasure |
+| AgentMeasure | ⭐ 313 | https://github.com/roy-tong/AgentMeasure |
 | traceAI | ⭐ 271 | https://github.com/future-agi/traceAI |
 | AEGIS | ⭐ 161 | https://github.com/antropos17/Aegis |
 | agenttrace | ⭐ 159 | https://github.com/luoyuctl/agenttrace |
 | KubeStellar | ⭐ 157 | https://github.com/kubestellar/console |
 | Open Bias | ⭐ 139 | https://github.com/open-bias/open-bias |
-| ai-evaluation | ⭐ 130 | https://github.com/future-agi/ai-evaluation |
+| ai-evaluation | ⭐ 131 | https://github.com/future-agi/ai-evaluation |
 | ax | ⭐ 124 | https://github.com/Necmttn/ax |
-| Agent Barn | ⭐ 118 | https://github.com/aai-labs/agent-barn |
+| Agent Barn | ⭐ 120 | https://github.com/aai-labs/agent-barn |
 | RewardHarness | ⭐ 109 | https://github.com/TIGER-AI-Lab/RewardHarness |
 | Dunetrace | ⭐ 73 | https://github.com/dunetrace/dunetrace |
 | agent-command-center-sdk | ⭐ 29 | https://github.com/future-agi/agent-command-center-sdk |
