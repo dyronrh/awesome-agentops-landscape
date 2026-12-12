@@ -933,5 +933,16 @@
     "pricing_label": "Free tier; $0.99 Day Pass",
     "pricing_url": "https://zambo.dev/day-pass/",
     "display_link": "https://zambo.dev"
+  },
+  {
+    "name": "Noveum",
+    "category": "paid",
+    "focus": "Tracing, evaluation and simulated-caller testing for voice and chat agents",
+    "official_url": "https://noveum.ai/",
+    "github_repo": "Noveum/noveum-trace",
+    "docs_url": "https://noveum.ai/en/docs",
+    "pricing_label": "Free plan; paid from $99/mo",
+    "pricing_url": "https://noveum.ai/en/pricing",
+    "display_link": "https://noveum.ai/en/solutions/llm-observability"
   }
 ]
