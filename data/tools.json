@@ -933,5 +933,16 @@
     "pricing_label": "Free tier; $0.99 Day Pass",
     "pricing_url": "https://zambo.dev/day-pass/",
     "display_link": "https://zambo.dev"
+  },
+  {
+    "name": "ctxflow OpenTelemetry SDKs",
+    "category": "open_source",
+    "focus": "OpenTelemetry SDKs for Python, Node.js and PHP that record the documents, versions and chunks each agent retrieved",
+    "official_url": "https://ctxflow.sh/",
+    "github_repo": "ctxflow-sh/ctxflow-edge",
+    "docs_url": "https://docs.ctxflow.sh/",
+    "pricing_label": "",
+    "pricing_url": "",
+    "display_link": "https://github.com/ctxflow-sh/ctxflow-edge"
   }
 ]
