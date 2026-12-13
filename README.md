@@ -20,7 +20,7 @@ Each week this repository highlights:
 [![License](https://img.shields.io/github/license/dyronrh/awesome-agentops-landscape?style=for-the-badge)](LICENSE)
 
 <!-- META:START -->
-**Last generated:** 2026-12-12  
+**Last generated:** 2026-12-13  
 **Automation:** GitHub Actions + GitHub API
 <!-- META:END -->
 
@@ -134,16 +134,16 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 | Laminar | ⭐ 3.6k | https://github.com/lmnr-ai/lmnr |
 | LLM Guard | ⭐ 3.2k | https://github.com/protectai/llm-guard |
 | OpenLIT | ⭐ 3.2k | https://github.com/openlit/openlit |
-| Future AGI | ⭐ 2.5k | https://github.com/future-agi/future-agi |
+| Future AGI | ⭐ 2.6k | https://github.com/future-agi/future-agi |
 | ClawBench | ⭐ 1.4k | https://github.com/TIGER-AI-Lab/ClawBench |
 | OrcaReplay | ⭐ 1.3k | https://github.com/Continuum-AI-Corp/OrcaReplay |
 | Weave (W&B) | ⭐ 1.2k | https://github.com/wandb/weave |
-| WebsiteBench | ⭐ 1.0k | https://github.com/TIGER-AI-Lab/WebsiteBench |
-| SandBase Harness | ⭐ 642 | https://github.com/sandbaseai/sandbase-harness |
+| WebsiteBench | ⭐ 1.1k | https://github.com/TIGER-AI-Lab/WebsiteBench |
+| SandBase Harness | ⭐ 643 | https://github.com/sandbaseai/sandbase-harness |
 | Agent Evaluation (AWS Labs) | ⭐ 378 | https://github.com/awslabs/agent-evaluation |
-| Monocle2AI | ⭐ 346 | https://github.com/monocle2ai/monocle |
-| AgentMeasure | ⭐ 313 | https://github.com/roy-tong/AgentMeasure |
-| traceAI | ⭐ 271 | https://github.com/future-agi/traceAI |
+| Monocle2AI | ⭐ 347 | https://github.com/monocle2ai/monocle |
+| AgentMeasure | ⭐ 322 | https://github.com/roy-tong/AgentMeasure |
+| traceAI | ⭐ 272 | https://github.com/future-agi/traceAI |
 | AEGIS | ⭐ 161 | https://github.com/antropos17/Aegis |
 | agenttrace | ⭐ 159 | https://github.com/luoyuctl/agenttrace |
 | KubeStellar | ⭐ 157 | https://github.com/kubestellar/console |
