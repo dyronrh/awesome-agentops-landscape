@@ -933,5 +933,16 @@
     "pricing_label": "Free tier; $0.99 Day Pass",
     "pricing_url": "https://zambo.dev/day-pass/",
     "display_link": "https://zambo.dev"
+  },
+  {
+    "name": "PilotDeck",
+    "category": "open_source",
+    "focus": "Self-hosted ProjectOps & AgentOps web console with idempotent CLI agent task updates, audit timelines, and SQLite token cost tracking",
+    "official_url": "https://github.com/PilotDeckAgentLabs/PilotDeck",
+    "github_repo": "PilotDeckAgentLabs/PilotDeck",
+    "docs_url": "https://github.com/PilotDeckAgentLabs/PilotDeck#readme",
+    "pricing_label": "",
+    "pricing_url": "",
+    "display_link": "https://github.com/PilotDeckAgentLabs/PilotDeck"
   }
 ]
