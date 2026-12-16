@@ -114,7 +114,7 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 <!-- OSS_TABLE:START -->
 | Tool | Stars | Links |
 |------|------|------|
-| LiteLLM | ⭐ 65.1k | https://github.com/BerriAI/litellm |
+| LiteLLM | ⭐ 65.2k | https://github.com/BerriAI/litellm |
 | Langfuse | ⭐ 38.7k | https://github.com/langfuse/langfuse |
 | Promptfoo | ⭐ 28.5k | https://github.com/promptfoo/promptfoo |
 | Opik (Comet) | ⭐ 23.6k | https://github.com/comet-ml/opik |
@@ -141,18 +141,18 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 | WebsiteBench | ⭐ 1.1k | https://github.com/TIGER-AI-Lab/WebsiteBench |
 | SandBase Harness | ⭐ 642 | https://github.com/sandbaseai/sandbase-harness |
 | Agent Evaluation (AWS Labs) | ⭐ 378 | https://github.com/awslabs/agent-evaluation |
+| AgentMeasure | ⭐ 349 | https://github.com/roy-tong/AgentMeasure |
 | Monocle2AI | ⭐ 347 | https://github.com/monocle2ai/monocle |
-| AgentMeasure | ⭐ 346 | https://github.com/roy-tong/AgentMeasure |
 | traceAI | ⭐ 274 | https://github.com/future-agi/traceAI |
 | agenttrace | ⭐ 161 | https://github.com/luoyuctl/agenttrace |
 | AEGIS | ⭐ 161 | https://github.com/antropos17/Aegis |
 | KubeStellar | ⭐ 157 | https://github.com/kubestellar/console |
-| Open Bias | ⭐ 139 | https://github.com/open-bias/open-bias |
+| Open Bias | ⭐ 140 | https://github.com/open-bias/open-bias |
 | ai-evaluation | ⭐ 131 | https://github.com/future-agi/ai-evaluation |
 | ax | ⭐ 124 | https://github.com/Necmttn/ax |
 | Agent Barn | ⭐ 120 | https://github.com/aai-labs/agent-barn |
 | RewardHarness | ⭐ 109 | https://github.com/TIGER-AI-Lab/RewardHarness |
-| Dunetrace | ⭐ 73 | https://github.com/dunetrace/dunetrace |
+| Dunetrace | ⭐ 75 | https://github.com/dunetrace/dunetrace |
 | agent-command-center-sdk | ⭐ 29 | https://github.com/future-agi/agent-command-center-sdk |
 | Cognipeer Console | ⭐ 28 | https://github.com/Cognipeer/console |
 | whatbroke | ⭐ 21 | https://github.com/arthi-arumugam-git/whatbroke |
