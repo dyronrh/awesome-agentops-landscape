@@ -20,7 +20,7 @@ Each week this repository highlights:
 [![License](https://img.shields.io/github/license/dyronrh/awesome-agentops-landscape?style=for-the-badge)](LICENSE)
 
 <!-- META:START -->
-**Last generated:** 2026-12-15  
+**Last generated:** 2026-12-16  
 **Automation:** GitHub Actions + GitHub API
 <!-- META:END -->
 
@@ -114,16 +114,16 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 <!-- OSS_TABLE:START -->
 | Tool | Stars | Links |
 |------|------|------|
-| LiteLLM | ⭐ 65.0k | https://github.com/BerriAI/litellm |
-| Langfuse | ⭐ 38.6k | https://github.com/langfuse/langfuse |
-| Promptfoo | ⭐ 28.4k | https://github.com/promptfoo/promptfoo |
+| LiteLLM | ⭐ 65.1k | https://github.com/BerriAI/litellm |
+| Langfuse | ⭐ 38.7k | https://github.com/langfuse/langfuse |
+| Promptfoo | ⭐ 28.5k | https://github.com/promptfoo/promptfoo |
 | Opik (Comet) | ⭐ 23.6k | https://github.com/comet-ml/opik |
-| DeepEval | ⭐ 20.2k | https://github.com/confident-ai/deepeval |
+| DeepEval | ⭐ 20.3k | https://github.com/confident-ai/deepeval |
 | RAGAS | ⭐ 16.6k | https://github.com/explodinggradients/ragas |
 | AgentNeo | ⭐ 16.2k | https://github.com/raga-ai-hub/RagaAI-Catalyst |
 | Phoenix (Arize) | ⭐ 12.7k | https://github.com/Arize-ai/phoenix |
-| Bifrost | ⭐ 10.4k | https://github.com/maximhq/bifrost |
-| Evidently AI | ⭐ 8.1k | https://github.com/evidentlyai/evidently |
+| Bifrost | ⭐ 10.5k | https://github.com/maximhq/bifrost |
+| Evidently AI | ⭐ 8.2k | https://github.com/evidentlyai/evidently |
 | NeMo Guardrails | ⭐ 7.7k | https://github.com/NVIDIA-NeMo/Guardrails |
 | Guardrails AI | ⭐ 7.7k | https://github.com/guardrails-ai/guardrails |
 | OpenLLMetry | ⭐ 7.6k | https://github.com/traceloop/openllmetry |
@@ -134,18 +134,18 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 | Laminar | ⭐ 3.6k | https://github.com/lmnr-ai/lmnr |
 | LLM Guard | ⭐ 3.2k | https://github.com/protectai/llm-guard |
 | OpenLIT | ⭐ 3.2k | https://github.com/openlit/openlit |
-| Future AGI | ⭐ 2.7k | https://github.com/future-agi/future-agi |
-| ClawBench | ⭐ 1.5k | https://github.com/TIGER-AI-Lab/ClawBench |
+| Future AGI | ⭐ 2.9k | https://github.com/future-agi/future-agi |
+| ClawBench | ⭐ 1.4k | https://github.com/TIGER-AI-Lab/ClawBench |
 | OrcaReplay | ⭐ 1.3k | https://github.com/Continuum-AI-Corp/OrcaReplay |
 | Weave (W&B) | ⭐ 1.2k | https://github.com/wandb/weave |
 | WebsiteBench | ⭐ 1.1k | https://github.com/TIGER-AI-Lab/WebsiteBench |
-| SandBase Harness | ⭐ 643 | https://github.com/sandbaseai/sandbase-harness |
+| SandBase Harness | ⭐ 642 | https://github.com/sandbaseai/sandbase-harness |
 | Agent Evaluation (AWS Labs) | ⭐ 378 | https://github.com/awslabs/agent-evaluation |
 | Monocle2AI | ⭐ 347 | https://github.com/monocle2ai/monocle |
-| AgentMeasure | ⭐ 341 | https://github.com/roy-tong/AgentMeasure |
-| traceAI | ⭐ 272 | https://github.com/future-agi/traceAI |
+| AgentMeasure | ⭐ 346 | https://github.com/roy-tong/AgentMeasure |
+| traceAI | ⭐ 274 | https://github.com/future-agi/traceAI |
+| agenttrace | ⭐ 161 | https://github.com/luoyuctl/agenttrace |
 | AEGIS | ⭐ 161 | https://github.com/antropos17/Aegis |
-| agenttrace | ⭐ 160 | https://github.com/luoyuctl/agenttrace |
 | KubeStellar | ⭐ 157 | https://github.com/kubestellar/console |
 | Open Bias | ⭐ 139 | https://github.com/open-bias/open-bias |
 | ai-evaluation | ⭐ 131 | https://github.com/future-agi/ai-evaluation |
