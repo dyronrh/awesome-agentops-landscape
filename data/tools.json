@@ -933,5 +933,16 @@
     "pricing_label": "Free tier; $0.99 Day Pass",
     "pricing_url": "https://zambo.dev/day-pass/",
     "display_link": "https://zambo.dev"
+  },
+  {
+    "name": "NeoMundi",
+    "category": "paid",
+    "focus": "Measures AI application behavior at runtime and links observations to verifiable technical evidence",
+    "official_url": "https://neomundi.io/",
+    "github_repo": "neomundi-io/neomundi-python-sdk",
+    "docs_url": "https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md",
+    "pricing_label": "Trial allowance; then usage-based",
+    "pricing_url": "https://controltower.neomundi.io/",
+    "display_link": "https://neomundi.io/"
   }
 ]
