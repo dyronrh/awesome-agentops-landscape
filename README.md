@@ -20,7 +20,7 @@ Each week this repository highlights:
 [![License](https://img.shields.io/github/license/dyronrh/awesome-agentops-landscape?style=for-the-badge)](LICENSE)
 
 <!-- META:START -->
-**Last generated:** 2026-12-16  
+**Last generated:** 2026-12-17  
 **Automation:** GitHub Actions + GitHub API
 <!-- META:END -->
 
@@ -134,27 +134,27 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 | Laminar | ⭐ 3.6k | https://github.com/lmnr-ai/lmnr |
 | LLM Guard | ⭐ 3.2k | https://github.com/protectai/llm-guard |
 | OpenLIT | ⭐ 3.2k | https://github.com/openlit/openlit |
-| Future AGI | ⭐ 2.9k | https://github.com/future-agi/future-agi |
+| Future AGI | ⭐ 3.0k | https://github.com/future-agi/future-agi |
 | ClawBench | ⭐ 1.4k | https://github.com/TIGER-AI-Lab/ClawBench |
 | OrcaReplay | ⭐ 1.3k | https://github.com/Continuum-AI-Corp/OrcaReplay |
 | Weave (W&B) | ⭐ 1.2k | https://github.com/wandb/weave |
 | WebsiteBench | ⭐ 1.1k | https://github.com/TIGER-AI-Lab/WebsiteBench |
-| SandBase Harness | ⭐ 642 | https://github.com/sandbaseai/sandbase-harness |
+| SandBase Harness | ⭐ 643 | https://github.com/sandbaseai/sandbase-harness |
 | Agent Evaluation (AWS Labs) | ⭐ 378 | https://github.com/awslabs/agent-evaluation |
-| AgentMeasure | ⭐ 349 | https://github.com/roy-tong/AgentMeasure |
-| Monocle2AI | ⭐ 347 | https://github.com/monocle2ai/monocle |
+| AgentMeasure | ⭐ 356 | https://github.com/roy-tong/AgentMeasure |
+| Monocle2AI | ⭐ 348 | https://github.com/monocle2ai/monocle |
 | traceAI | ⭐ 274 | https://github.com/future-agi/traceAI |
 | agenttrace | ⭐ 161 | https://github.com/luoyuctl/agenttrace |
 | AEGIS | ⭐ 161 | https://github.com/antropos17/Aegis |
 | KubeStellar | ⭐ 157 | https://github.com/kubestellar/console |
 | Open Bias | ⭐ 140 | https://github.com/open-bias/open-bias |
-| ai-evaluation | ⭐ 131 | https://github.com/future-agi/ai-evaluation |
+| ai-evaluation | ⭐ 133 | https://github.com/future-agi/ai-evaluation |
 | ax | ⭐ 124 | https://github.com/Necmttn/ax |
 | Agent Barn | ⭐ 120 | https://github.com/aai-labs/agent-barn |
 | RewardHarness | ⭐ 109 | https://github.com/TIGER-AI-Lab/RewardHarness |
 | Dunetrace | ⭐ 75 | https://github.com/dunetrace/dunetrace |
 | agent-command-center-sdk | ⭐ 29 | https://github.com/future-agi/agent-command-center-sdk |
-| Cognipeer Console | ⭐ 28 | https://github.com/Cognipeer/console |
+| Cognipeer Console | ⭐ 27 | https://github.com/Cognipeer/console |
 | whatbroke | ⭐ 21 | https://github.com/arthi-arumugam-git/whatbroke |
 | Ponder | ⭐ 7 | https://github.com/Quinnod345/ponder |
 | APort | ⭐ 4 | https://github.com/aporthq/aport-integrations |
