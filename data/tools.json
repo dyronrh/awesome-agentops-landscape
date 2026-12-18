@@ -933,5 +933,16 @@
     "pricing_label": "Free tier; $0.99 Day Pass",
     "pricing_url": "https://zambo.dev/day-pass/",
     "display_link": "https://zambo.dev"
+  },
+  {
+    "name": "Bot Lookout",
+    "category": "paid",
+    "focus": "Outside-in testing of customer support AI agents against the company's own help pages",
+    "official_url": "https://botlookout.com/",
+    "github_repo": "",
+    "docs_url": "https://botlookout.com/how-to-test-a-customer-support-ai-agent",
+    "pricing_label": "Free check first; custom plans",
+    "pricing_url": "",
+    "display_link": "https://botlookout.com/?utm_source=github-agentops&utm_medium=github&utm_campaign=botlookout"
   }
 ]
