@@ -891,6 +891,17 @@
     "display_link": "https://keybark.com/?utm_source=awesome-agentops&utm_medium=listing&utm_campaign=w1&utm_content=agentops-pr"
     },
   {
+    "name": "LEEVAR Battery",
+    "category": "open_source",
+    "focus": "Local MIT CLI that grades recorded agent conversations with a judge model you choose; reports NOT TESTED instead of guessing and adds fix notes for failed tests",
+    "official_url": "https://github.com/forevercrab321-svg/leevar-battery",
+    "github_repo": "forevercrab321-svg/leevar-battery",
+    "docs_url": "https://github.com/forevercrab321-svg/leevar-battery#readme",
+    "pricing_label": "",
+    "pricing_url": "",
+    "display_link": "https://github.com/forevercrab321-svg/leevar-battery"
+  },
+  {
     "name": "agentstats",
     "category": "open_source",
     "focus": "Run-to-run variance, significance tests and run-count planning from repeated agent-benchmark results; analysis only, not an agent runner.",
