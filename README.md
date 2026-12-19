@@ -20,7 +20,7 @@ Each week this repository highlights:
 [![License](https://img.shields.io/github/license/dyronrh/awesome-agentops-landscape?style=for-the-badge)](LICENSE)
 
 <!-- META:START -->
-**Last generated:** 2026-12-18  
+**Last generated:** 2026-12-19  
 **Automation:** GitHub Actions + GitHub API
 <!-- META:END -->
 
@@ -134,19 +134,19 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 | Laminar | ⭐ 3.6k | https://github.com/lmnr-ai/lmnr |
 | LLM Guard | ⭐ 3.2k | https://github.com/protectai/llm-guard |
 | OpenLIT | ⭐ 3.2k | https://github.com/openlit/openlit |
-| Future AGI | ⭐ 3.1k | https://github.com/future-agi/future-agi |
+| Future AGI | ⭐ 3.2k | https://github.com/future-agi/future-agi |
 | ClawBench | ⭐ 1.4k | https://github.com/TIGER-AI-Lab/ClawBench |
-| OrcaReplay | ⭐ 1.3k | https://github.com/Continuum-AI-Corp/OrcaReplay |
+| OrcaReplay | ⭐ 1.2k | https://github.com/Continuum-AI-Corp/OrcaReplay |
 | Weave (W&B) | ⭐ 1.2k | https://github.com/wandb/weave |
 | WebsiteBench | ⭐ 1.1k | https://github.com/TIGER-AI-Lab/WebsiteBench |
 | SandBase Harness | ⭐ 643 | https://github.com/sandbaseai/sandbase-harness |
 | Agent Evaluation (AWS Labs) | ⭐ 378 | https://github.com/awslabs/agent-evaluation |
-| AgentMeasure | ⭐ 367 | https://github.com/roy-tong/AgentMeasure |
+| AgentMeasure | ⭐ 371 | https://github.com/roy-tong/AgentMeasure |
 | Monocle2AI | ⭐ 348 | https://github.com/monocle2ai/monocle |
 | traceAI | ⭐ 275 | https://github.com/future-agi/traceAI |
 | agenttrace | ⭐ 161 | https://github.com/luoyuctl/agenttrace |
 | AEGIS | ⭐ 161 | https://github.com/antropos17/Aegis |
-| KubeStellar | ⭐ 159 | https://github.com/kubestellar/console |
+| KubeStellar | ⭐ 160 | https://github.com/kubestellar/console |
 | Open Bias | ⭐ 140 | https://github.com/open-bias/open-bias |
 | ai-evaluation | ⭐ 134 | https://github.com/future-agi/ai-evaluation |
 | ax | ⭐ 124 | https://github.com/Necmttn/ax |
@@ -161,11 +161,11 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 | Council of AI GSPC | ⭐ 4 | https://github.com/CSOAI-ORG/councilof-ai |
 | YYLO Benchmark | ⭐ 2 | https://github.com/yylo-dev/yylo-benchmark |
 | te-drift-detector | ⭐ 1 | https://github.com/hermes-labs-ai/te-drift-detector |
-| AEGIS by 100monkeys.ai | ⭐ 1 | https://github.com/100monkeys-ai/aegis-orchestrator |
 | agentcheck | ⭐ 0 | https://github.com/paprika-org/agentcheck |
 | agent-bill-guard | ⭐ 0 | https://github.com/paprika-org/agent-bill-guard |
 | agent-watch | ⭐ 0 | https://github.com/soul-sol/agent-watch |
 | Cognipeer Observability | ⭐ 0 | https://github.com/Cognipeer/cognipeer-observability |
+| AEGIS by 100monkeys.ai | ⭐ 0 | https://github.com/100monkeys-ai/aegis-orchestrator |
 | agentstats | ⭐ 0 | https://github.com/RishabhPande/agentstats |
 <!-- OSS_TABLE:END -->
 
