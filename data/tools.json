@@ -901,6 +901,7 @@
     "pricing_url": "",
     "display_link": "https://github.com/RishabhPande/agentstats"
      },
+  { "name": "support-bot-tests", "category": "open_source", "focus": "40 test questions for customer support AI agents with pass and fail rules for each, and a script that turns the replies into a scorecard", "official_url": "https://github.com/botlookout/support-bot-tests", "github_repo": "botlookout/support-bot-tests", "docs_url": "https://github.com/botlookout/support-bot-tests", "pricing_label": "", "pricing_url": "", "display_link": "https://github.com/botlookout/support-bot-tests" },
   {
     "name": "Vulnify",
     "category": "paid",
