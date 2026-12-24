@@ -20,7 +20,7 @@ Each week this repository highlights:
 [![License](https://img.shields.io/github/license/dyronrh/awesome-agentops-landscape?style=for-the-badge)](LICENSE)
 
 <!-- META:START -->
-**Last generated:** 2026-12-23  
+**Last generated:** 2026-12-24  
 **Automation:** GitHub Actions + GitHub API
 <!-- META:END -->
 
@@ -114,15 +114,15 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 <!-- OSS_TABLE:START -->
 | Tool | Stars | Links |
 |------|------|------|
-| LiteLLM | ⭐ 65.6k | https://github.com/BerriAI/litellm |
+| LiteLLM | ⭐ 65.7k | https://github.com/BerriAI/litellm |
 | Langfuse | ⭐ 39.0k | https://github.com/langfuse/langfuse |
 | Promptfoo | ⭐ 28.8k | https://github.com/promptfoo/promptfoo |
 | Opik (Comet) | ⭐ 23.7k | https://github.com/comet-ml/opik |
-| DeepEval | ⭐ 20.4k | https://github.com/confident-ai/deepeval |
+| DeepEval | ⭐ 20.5k | https://github.com/confident-ai/deepeval |
 | RAGAS | ⭐ 16.7k | https://github.com/explodinggradients/ragas |
 | AgentNeo | ⭐ 16.2k | https://github.com/raga-ai-hub/RagaAI-Catalyst |
 | Phoenix (Arize) | ⭐ 12.8k | https://github.com/Arize-ai/phoenix |
-| Bifrost | ⭐ 10.6k | https://github.com/maximhq/bifrost |
+| Bifrost | ⭐ 10.7k | https://github.com/maximhq/bifrost |
 | Evidently AI | ⭐ 8.2k | https://github.com/evidentlyai/evidently |
 | NeMo Guardrails | ⭐ 7.8k | https://github.com/NVIDIA-NeMo/Guardrails |
 | Guardrails AI | ⭐ 7.7k | https://github.com/guardrails-ai/guardrails |
@@ -130,7 +130,7 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 | Helicone | ⭐ 6.3k | https://github.com/Helicone/helicone |
 | AgentOps SDK | ⭐ 6.0k | https://github.com/AgentOps-AI/agentops |
 | Agenta | ⭐ 5.0k | https://github.com/agenta-ai/agenta |
-| Future AGI | ⭐ 3.8k | https://github.com/future-agi/future-agi |
+| Future AGI | ⭐ 4.2k | https://github.com/future-agi/future-agi |
 | TruLens | ⭐ 3.7k | https://github.com/truera/trulens |
 | Laminar | ⭐ 3.6k | https://github.com/lmnr-ai/lmnr |
 | LLM Guard | ⭐ 3.2k | https://github.com/protectai/llm-guard |
@@ -140,7 +140,7 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 | WebsiteBench | ⭐ 1.2k | https://github.com/TIGER-AI-Lab/WebsiteBench |
 | Weave (W&B) | ⭐ 1.2k | https://github.com/wandb/weave |
 | SandBase Harness | ⭐ 643 | https://github.com/sandbaseai/sandbase-harness |
-| AgentMeasure | ⭐ 421 | https://github.com/roy-tong/AgentMeasure |
+| AgentMeasure | ⭐ 439 | https://github.com/roy-tong/AgentMeasure |
 | Agent Evaluation (AWS Labs) | ⭐ 378 | https://github.com/awslabs/agent-evaluation |
 | Monocle2AI | ⭐ 349 | https://github.com/monocle2ai/monocle |
 | traceAI | ⭐ 275 | https://github.com/future-agi/traceAI |
