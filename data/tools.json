@@ -933,5 +933,16 @@
     "pricing_label": "Free tier; $0.99 Day Pass",
     "pricing_url": "https://zambo.dev/day-pass/",
     "display_link": "https://zambo.dev"
+  },
+  {
+    "name": "Autocode",
+    "category": "open_source",
+    "focus": "Self-hosted control plane for OpenCode agents: scheduled and idle wakes, per-agent cost caps and spend tracking, messages and locks across machines, and an Inbox for the owner's approvals.",
+    "official_url": "https://github.com/myurasov/Autocode",
+    "github_repo": "myurasov/Autocode",
+    "docs_url": "https://github.com/myurasov/Autocode#readme",
+    "pricing_label": "",
+    "pricing_url": "",
+    "display_link": "https://github.com/myurasov/Autocode"
   }
 ]
