@@ -933,5 +933,16 @@
     "pricing_label": "Free tier; $0.99 Day Pass",
     "pricing_url": "https://zambo.dev/day-pass/",
     "display_link": "https://zambo.dev"
+  },
+  {
+    "name": "Sovereign Browser Companion",
+    "category": "open_source",
+    "focus": "Local MV3 browser extension and 127.0.0.1 bridge gating Shadow-AI pastes, uploads and DOM writes with INT8 ONNX PII pre-screening, Qwen3-4B action gating and HMAC-chained audit receipts",
+    "official_url": "https://github.com/Chargezen/sovereign-browser-companion",
+    "github_repo": "Chargezen/sovereign-browser-companion",
+    "docs_url": "https://github.com/Chargezen/sovereign-browser-companion#readme",
+    "pricing_label": "",
+    "pricing_url": "",
+    "display_link": "https://github.com/Chargezen/sovereign-browser-companion"
   }
 ]
