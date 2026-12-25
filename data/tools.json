@@ -933,5 +933,16 @@
     "pricing_label": "Free tier; $0.99 Day Pass",
     "pricing_url": "https://zambo.dev/day-pass/",
     "display_link": "https://zambo.dev"
+  },
+  {
+    "name": "AgentVault",
+    "category": "open_source",
+    "focus": "Local-first Python AI agent containment runtime with Docker sandboxing, human approval gates, and 9 native tools",
+    "official_url": "https://github.com/ofraMesseJ/AgentVault",
+    "github_repo": "ofraMesseJ/AgentVault",
+    "docs_url": "https://github.com/ofraMesseJ/AgentVault#readme",
+    "pricing_label": "",
+    "pricing_url": "",
+    "display_link": "https://github.com/ofraMesseJ/AgentVault"
   }
 ]
