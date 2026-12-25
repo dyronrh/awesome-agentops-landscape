@@ -933,5 +933,27 @@
     "pricing_label": "Free tier; $0.99 Day Pass",
     "pricing_url": "https://zambo.dev/day-pass/",
     "display_link": "https://zambo.dev"
+  },
+  {
+    "name": "Trustabl Agent Reliability Analyzer",
+    "category": "open_source",
+    "focus": "Deterministic static analysis of AI agent and MCP server code (9 SDKs, 7 languages) for reliability gaps such as vague tool descriptions, missing retries/timeouts and over-broad tool grants, then applies the fixes as edits; runs locally, no LLM",
+    "official_url": "https://github.com/trustabl/agent-reliability-analyzer",
+    "github_repo": "trustabl/agent-reliability-analyzer",
+    "docs_url": "https://github.com/trustabl/agent-reliability-analyzer#readme",
+    "pricing_label": "",
+    "pricing_url": "",
+    "display_link": "https://github.com/trustabl/agent-reliability-analyzer"
+  },
+  {
+    "name": "Trustabl Probe",
+    "category": "open_source",
+    "focus": "Runs an agent tool in an isolated OpenShell or Docker sandbox, records the network destinations it actually reaches, and generates a least-privilege OpenShell network policy draft from that evidence, plus static checks for hardcoded credentials and missing timeouts",
+    "official_url": "https://github.com/trustabl/agent-network-access-probe",
+    "github_repo": "trustabl/agent-network-access-probe",
+    "docs_url": "https://github.com/trustabl/agent-network-access-probe#readme",
+    "pricing_label": "",
+    "pricing_url": "",
+    "display_link": "https://github.com/trustabl/agent-network-access-probe"
   }
 ]
