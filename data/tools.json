@@ -933,5 +933,16 @@
     "pricing_label": "Free tier; $0.99 Day Pass",
     "pricing_url": "https://zambo.dev/day-pass/",
     "display_link": "https://zambo.dev"
+  },
+  {
+    "name": "MixAI",
+    "category": "paid",
+    "focus": "Multi-model API gateway with a public feed of endpoint formats and pricing by routing group",
+    "official_url": "https://imixai.xyz/",
+    "github_repo": "",
+    "docs_url": "https://imixai.xyz/pricing",
+    "pricing_label": "Usage-based",
+    "pricing_url": "https://imixai.xyz/pricing",
+    "display_link": "https://imixai.xyz/"
   }
 ]
