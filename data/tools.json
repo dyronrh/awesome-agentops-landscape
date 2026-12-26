@@ -933,5 +933,16 @@
     "pricing_label": "Free tier; $0.99 Day Pass",
     "pricing_url": "https://zambo.dev/day-pass/",
     "display_link": "https://zambo.dev"
+  },
+  {
+    "name": "Kunavo",
+    "category": "paid",
+    "focus": "AI API gateway with shared-balance key groups, monthly key limits, and per-key usage/cost export for calls through Kunavo",
+    "official_url": "https://kunavo.com",
+    "github_repo": "",
+    "docs_url": "https://kunavo.com/docs/usage",
+    "pricing_label": "Prepaid usage-based",
+    "pricing_url": "https://kunavo.com/pricing",
+    "display_link": "https://kunavo.com"
   }
 ]
