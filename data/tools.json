@@ -933,5 +933,16 @@
     "pricing_label": "Free tier; $0.99 Day Pass",
     "pricing_url": "https://zambo.dev/day-pass/",
     "display_link": "https://zambo.dev"
+  },
+  {
+    "name": "Kaeso",
+    "category": "open_source",
+    "focus": "Self-hosted AI gateway with hard or soft budgets, SSO, roles, audit logs, and request logs with cost and timing",
+    "official_url": "https://kaeso.app",
+    "github_repo": "logicplanes/kaeso",
+    "docs_url": "https://docs.kaeso.app",
+    "pricing_label": "",
+    "pricing_url": "",
+    "display_link": "https://github.com/logicplanes/kaeso"
   }
 ]
