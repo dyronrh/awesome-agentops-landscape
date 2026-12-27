@@ -20,7 +20,7 @@ Each week this repository highlights:
 [![License](https://img.shields.io/github/license/dyronrh/awesome-agentops-landscape?style=for-the-badge)](LICENSE)
 
 <!-- META:START -->
-**Last generated:** 2026-12-26  
+**Last generated:** 2026-12-27  
 **Automation:** GitHub Actions + GitHub API
 <!-- META:END -->
 
@@ -124,11 +124,11 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 | Phoenix (Arize) | ⭐ 12.8k | https://github.com/Arize-ai/phoenix |
 | Bifrost | ⭐ 10.7k | https://github.com/maximhq/bifrost |
 | Evidently AI | ⭐ 8.2k | https://github.com/evidentlyai/evidently |
-| NeMo Guardrails | ⭐ 7.8k | https://github.com/NVIDIA-NeMo/Guardrails |
+| NeMo Guardrails | ⭐ 7.9k | https://github.com/NVIDIA-NeMo/Guardrails |
 | Guardrails AI | ⭐ 7.7k | https://github.com/guardrails-ai/guardrails |
 | OpenLLMetry | ⭐ 7.6k | https://github.com/traceloop/openllmetry |
+| Future AGI | ⭐ 6.8k | https://github.com/future-agi/future-agi |
 | Helicone | ⭐ 6.3k | https://github.com/Helicone/helicone |
-| Future AGI | ⭐ 6.1k | https://github.com/future-agi/future-agi |
 | AgentOps SDK | ⭐ 6.0k | https://github.com/AgentOps-AI/agentops |
 | Agenta | ⭐ 5.0k | https://github.com/agenta-ai/agenta |
 | TruLens | ⭐ 3.7k | https://github.com/truera/trulens |
@@ -136,18 +136,18 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 | LLM Guard | ⭐ 3.2k | https://github.com/protectai/llm-guard |
 | OpenLIT | ⭐ 3.2k | https://github.com/openlit/openlit |
 | ClawBench | ⭐ 1.4k | https://github.com/TIGER-AI-Lab/ClawBench |
+| WebsiteBench | ⭐ 1.3k | https://github.com/TIGER-AI-Lab/WebsiteBench |
 | OrcaReplay | ⭐ 1.2k | https://github.com/Continuum-AI-Corp/OrcaReplay |
-| WebsiteBench | ⭐ 1.2k | https://github.com/TIGER-AI-Lab/WebsiteBench |
 | Weave (W&B) | ⭐ 1.2k | https://github.com/wandb/weave |
 | SandBase Harness | ⭐ 643 | https://github.com/sandbaseai/sandbase-harness |
-| AgentMeasure | ⭐ 457 | https://github.com/roy-tong/AgentMeasure |
+| AgentMeasure | ⭐ 473 | https://github.com/roy-tong/AgentMeasure |
 | Agent Evaluation (AWS Labs) | ⭐ 378 | https://github.com/awslabs/agent-evaluation |
-| Monocle2AI | ⭐ 349 | https://github.com/monocle2ai/monocle |
-| traceAI | ⭐ 277 | https://github.com/future-agi/traceAI |
+| Monocle2AI | ⭐ 348 | https://github.com/monocle2ai/monocle |
+| traceAI | ⭐ 280 | https://github.com/future-agi/traceAI |
 | agenttrace | ⭐ 165 | https://github.com/luoyuctl/agenttrace |
+| AEGIS | ⭐ 164 | https://github.com/antropos17/Aegis |
 | KubeStellar | ⭐ 163 | https://github.com/kubestellar/console |
-| AEGIS | ⭐ 163 | https://github.com/antropos17/Aegis |
-| ai-evaluation | ⭐ 138 | https://github.com/future-agi/ai-evaluation |
+| ai-evaluation | ⭐ 141 | https://github.com/future-agi/ai-evaluation |
 | ax | ⭐ 125 | https://github.com/Necmttn/ax |
 | Agent Barn | ⭐ 122 | https://github.com/aai-labs/agent-barn |
 | RewardHarness | ⭐ 109 | https://github.com/TIGER-AI-Lab/RewardHarness |
@@ -160,13 +160,13 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 | Council of AI GSPC | ⭐ 4 | https://github.com/CSOAI-ORG/councilof-ai |
 | YYLO Benchmark | ⭐ 2 | https://github.com/yylo-dev/yylo-benchmark |
 | te-drift-detector | ⭐ 1 | https://github.com/hermes-labs-ai/te-drift-detector |
+| agentstats | ⭐ 1 | https://github.com/RishabhPande/agentstats |
 | Open Bias | ⭐ ? | https://github.com/open-bias/open-bias |
 | agentcheck | ⭐ 0 | https://github.com/paprika-org/agentcheck |
 | agent-bill-guard | ⭐ 0 | https://github.com/paprika-org/agent-bill-guard |
 | agent-watch | ⭐ 0 | https://github.com/soul-sol/agent-watch |
 | Cognipeer Observability | ⭐ 0 | https://github.com/Cognipeer/cognipeer-observability |
 | AEGIS by 100monkeys.ai | ⭐ 0 | https://github.com/100monkeys-ai/aegis-orchestrator |
-| agentstats | ⭐ 0 | https://github.com/RishabhPande/agentstats |
 <!-- OSS_TABLE:END -->
 
 Stars updated daily via GitHub Actions.
