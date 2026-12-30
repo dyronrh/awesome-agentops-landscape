@@ -933,5 +933,16 @@
     "pricing_label": "Free tier; $0.99 Day Pass",
     "pricing_url": "https://zambo.dev/day-pass/",
     "display_link": "https://zambo.dev"
+  },
+  {
+    "name": "Evalkeeper",
+    "category": "open_source",
+    "focus": "TypeScript eval harness that compares models on a person-confirmed answer key by accuracy, must-pass misses, speed and cost, with a weekly drift check",
+    "official_url": "https://seanhudson.github.io/evalkeeper/",
+    "github_repo": "seanhudson/evalkeeper",
+    "docs_url": "https://seanhudson.github.io/evalkeeper/",
+    "pricing_label": "",
+    "pricing_url": "",
+    "display_link": "https://github.com/seanhudson/evalkeeper"
   }
 ]
