@@ -933,5 +933,16 @@
     "pricing_label": "Free tier; $0.99 Day Pass",
     "pricing_url": "https://zambo.dev/day-pass/",
     "display_link": "https://zambo.dev"
+  },
+  {
+    "name": "Zespan",
+    "category": "paid",
+    "focus": "Finds failed and wrong agent runs, shows the step and likely reason, suggests fixes to review, with evaluations and guardrails",
+    "official_url": "https://zespan.com/",
+    "github_repo": "",
+    "docs_url": "https://docs.zespan.com/",
+    "pricing_label": "Free tier (10K traces/mo); $99/mo; $499/mo",
+    "pricing_url": "https://zespan.com/pricing",
+    "display_link": "https://zespan.com"
   }
 ]
