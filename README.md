@@ -20,7 +20,7 @@ Each week this repository highlights:
 [![License](https://img.shields.io/github/license/dyronrh/awesome-agentops-landscape?style=for-the-badge)](LICENSE)
 
 <!-- META:START -->
-**Last generated:** 2026-12-31  
+**Last generated:** 2027-01-01  
 **Automation:** GitHub Actions + GitHub API
 <!-- META:END -->
 
@@ -123,7 +123,7 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 | AgentNeo | ⭐ 16.2k | https://github.com/raga-ai-hub/RagaAI-Catalyst |
 | Phoenix (Arize) | ⭐ 12.9k | https://github.com/Arize-ai/phoenix |
 | Bifrost | ⭐ 10.8k | https://github.com/maximhq/bifrost |
-| Future AGI | ⭐ 8.4k | https://github.com/future-agi/future-agi |
+| Future AGI | ⭐ 8.6k | https://github.com/future-agi/future-agi |
 | Evidently AI | ⭐ 8.2k | https://github.com/evidentlyai/evidently |
 | NeMo Guardrails | ⭐ 7.9k | https://github.com/NVIDIA-NeMo/Guardrails |
 | Guardrails AI | ⭐ 7.7k | https://github.com/guardrails-ai/guardrails |
@@ -140,12 +140,12 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 | OrcaReplay | ⭐ 1.3k | https://github.com/Continuum-AI-Corp/OrcaReplay |
 | Weave (W&B) | ⭐ 1.2k | https://github.com/wandb/weave |
 | SandBase Harness | ⭐ 644 | https://github.com/sandbaseai/sandbase-harness |
-| AgentMeasure | ⭐ 517 | https://github.com/roy-tong/AgentMeasure |
+| AgentMeasure | ⭐ 535 | https://github.com/roy-tong/AgentMeasure |
 | Agent Evaluation (AWS Labs) | ⭐ 380 | https://github.com/awslabs/agent-evaluation |
 | Monocle2AI | ⭐ 348 | https://github.com/monocle2ai/monocle |
 | traceAI | ⭐ 284 | https://github.com/future-agi/traceAI |
 | AEGIS | ⭐ 167 | https://github.com/antropos17/Aegis |
-| agenttrace | ⭐ 165 | https://github.com/luoyuctl/agenttrace |
+| agenttrace | ⭐ 166 | https://github.com/luoyuctl/agenttrace |
 | KubeStellar | ⭐ 163 | https://github.com/kubestellar/console |
 | ai-evaluation | ⭐ 144 | https://github.com/future-agi/ai-evaluation |
 | ax | ⭐ 126 | https://github.com/Necmttn/ax |
