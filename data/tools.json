@@ -933,5 +933,16 @@
     "pricing_label": "Free tier; $0.99 Day Pass",
     "pricing_url": "https://zambo.dev/day-pass/",
     "display_link": "https://zambo.dev"
+  },
+  {
+    "name": "Loop City",
+    "category": "open_source",
+    "focus": "Status view that draws running AI agents as a live city, showing which are working, stopped or waiting on a person",
+    "official_url": "https://loopcity.ai",
+    "github_repo": "dcblack87/LoopCity",
+    "docs_url": "https://github.com/dcblack87/LoopCity/tree/main/docs",
+    "pricing_label": "",
+    "pricing_url": "",
+    "display_link": "https://github.com/dcblack87/LoopCity"
   }
 ]
