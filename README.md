@@ -167,6 +167,7 @@ AgentOps platforms are instrumented via **OpenTelemetry**, where each agent sess
 | agent-watch | ⭐ 0 | https://github.com/soul-sol/agent-watch |
 | Cognipeer Observability | ⭐ 0 | https://github.com/Cognipeer/cognipeer-observability |
 | AEGIS by 100monkeys.ai | ⭐ 0 | https://github.com/100monkeys-ai/aegis-orchestrator |
+| otel-scrub | ⭐ 0 | https://github.com/vovanmix-oss/otel-scrub |
 <!-- OSS_TABLE:END -->
 
 Stars updated daily via GitHub Actions.
